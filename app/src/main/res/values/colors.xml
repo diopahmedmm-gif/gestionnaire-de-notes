@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================
+         Palette officielle de l'examen (valeurs fixes des notes)
+         ============================================================ -->
+    <color name="note_noir">#000000</color>
+    <color name="note_blanc">#FFFFFF</color>
+    <color name="note_gris">#828282</color>
+    <color name="note_vert">#219653</color>
+    <color name="note_rouge">#EB5757</color>
+    <color name="note_bleu">#2F80ED</color>
+    <color name="note_jaune">#F2C94C</color>
+    <color name="note_orange">#F2994A</color>
+
+    <!-- ============================================================
+         Couleurs de l'interface (adaptées en mode sombre via
+         values-night/colors.xml)
+         ============================================================ -->
+    <color name="app_background">#FFFFFF</color>
+    <color name="app_surface">#F4F4F4</color>
+    <color name="app_outline">#E0E0E0</color>
+    <color name="app_text_primary">#000000</color>
+    <color name="app_text_secondary">#828282</color>
+
+    <!-- Texte affiché sur une carte/un fond coloré -->
+    <color name="on_color_primary">#FFFFFF</color>
+    <color name="on_color_secondary">#E6FFFFFF</color>
+
+    <!-- Bouton d'action principal (Créer / Modifier) et badge favori -->
+    <color name="action_button">#1A1A1A</color>
+    <color name="favorite_badge_bg">#1A1A1A</color>
+    <color name="favorite_star">#F2C94C</color>
+
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Surcharges pour le mode sombre. La palette des notes reste
+         identique : seules les couleurs de l'interface changent. -->
+    <color name="app_background">#121212</color>
+    <color name="app_surface">#262626</color>
+    <color name="app_outline">#3A3A3A</color>
+    <color name="app_text_primary">#FFFFFF</color>
+    <color name="app_text_secondary">#AAAAAA</color>
+
+    <color name="action_button">#000000</color>
+
+</resources>

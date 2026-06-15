@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Gestionnaire de Notes</string>
+
+    <!-- Écran liste -->
+    <string name="empty_notes">Aucune notes</string>
+    <string name="empty_search">Aucun résultat</string>
+    <string name="empty_favorites">Aucun favori</string>
+    <string name="search_hint">Rechercher</string>
+    <string name="favorites">Favoris</string>
+    <string name="add_note">Ajouter une note</string>
+    <string name="more_options">Plus d\'options</string>
+    <string name="note_count_zero">Aucune note</string>
+    <string name="note_count_one">1 note</string>
+    <string name="note_count_other">%1$d notes</string>
+
+    <!-- Menu -->
+    <string name="sort">Trier</string>
+    <string name="sort_by_date">Plus récentes d\'abord</string>
+    <string name="sort_by_date_asc">Plus anciennes d\'abord</string>
+    <string name="sort_by_title">Par titre (A → Z)</string>
+    <string name="sort_by_favorite">Favoris d\'abord</string>
+    <string name="dark_mode">Mode sombre</string>
+
+    <!-- Éditeur -->
+    <string name="title_hint">Titre</string>
+    <string name="content_hint">Écrivez votre note…</string>
+    <string name="create">Créer</string>
+    <string name="update">Modifier</string>
+    <string name="back">Retour</string>
+    <string name="choose_color">Choisir une couleur</string>
+    <string name="share_note">Partager</string>
+    <string name="delete_note">Supprimer</string>
+
+    <!-- Messages -->
+    <string name="error_empty_note">Impossible d\'enregistrer une note vide</string>
+    <string name="note_saved">Note enregistrée</string>
+    <string name="note_updated">Note modifiée</string>
+    <string name="note_deleted">Note supprimée</string>
+    <string name="undo">Annuler</string>
+    <string name="added_to_favorites">Ajoutée aux favoris</string>
+    <string name="removed_from_favorites">Retirée des favoris</string>
+    <string name="delete_confirm_title">Supprimer la note ?</string>
+    <string name="delete_confirm_message">Cette action est définitive.</string>
+    <string name="cancel">Annuler</string>
+    <string name="confirm_delete">Supprimer</string>
+    <string name="share_subject">Note : %1$s</string>
+</resources>

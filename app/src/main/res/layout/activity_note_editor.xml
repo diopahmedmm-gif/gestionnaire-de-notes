@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/editor_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:background="@color/note_vert">
+
+    <!-- ===================== Barre d'actions ===================== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingTop="4dp">
+
+        <ImageButton
+            android:id="@+id/back_button"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/note_noir" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/share_button"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/share_note"
+            android:src="@drawable/ic_share"
+            android:visibility="gone"
+            app:tint="@color/note_noir"
+            tools:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/delete_button"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/delete_note"
+            android:src="@drawable/ic_delete"
+            android:visibility="gone"
+            app:tint="@color/note_noir"
+            tools:visibility="visible" />
+
+    </LinearLayout>
+
+    <!-- ===================== Sélecteur de couleur ===================== -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/color_picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/spacing_medium"
+            android:paddingVertical="@dimen/spacing_small" />
+
+    </HorizontalScrollView>
+
+    <!-- ===================== Titre ===================== -->
+    <EditText
+        android:id="@+id/title_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:hint="@string/title_hint"
+        android:inputType="textCapSentences"
+        android:maxLines="2"
+        android:paddingHorizontal="@dimen/spacing_medium"
+        android:paddingVertical="@dimen/spacing_small"
+        android:textColor="@color/note_noir"
+        android:textColorHint="#66000000"
+        android:textSize="@dimen/text_title_3"
+        android:textStyle="bold"
+        tools:text="Note 1" />
+
+    <!-- ===================== Contenu ===================== -->
+    <EditText
+        android:id="@+id/content_input"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:gravity="top|start"
+        android:hint="@string/content_hint"
+        android:inputType="textMultiLine|textCapSentences"
+        android:paddingHorizontal="@dimen/spacing_medium"
+        android:paddingTop="4dp"
+        android:textColor="@color/note_noir"
+        android:textColorHint="#66000000"
+        android:textSize="@dimen/text_text_1" />
+
+    <!-- ===================== Bouton enregistrer ===================== -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/save_button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="@dimen/spacing_medium"
+        android:text="@string/create"
+        android:textColor="@color/note_blanc"
+        android:textSize="@dimen/text_title_4"
+        android:textStyle="bold"
+        app:backgroundTint="@color/action_button"
+        app:cornerRadius="16dp" />
+
+</LinearLayout>

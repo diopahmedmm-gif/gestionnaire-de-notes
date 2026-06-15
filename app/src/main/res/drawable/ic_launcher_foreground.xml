@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Feuille de note (zone de sécurité : centrée dans 72x72) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,30h22l16,16v32a4,4 0 0 1 -4,4h-34a4,4 0 0 1 -4,-4v-44a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#BBD6FB"
+        android:pathData="M62,30l16,16h-16z" />
+    <!-- Lignes de texte -->
+    <path
+        android:fillColor="#2F80ED"
+        android:pathData="M44,54h26v3h-26z M44,62h26v3h-26z M44,70h18v3h-18z" />
+</vector>
